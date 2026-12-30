@@ -32,7 +32,7 @@ Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | | | |
+| | 1 | trous remplis, 3 équipements ajoutés | validateur W3C KO | même vérificateur lancé en locale: npx --yes vnu-jar@26.12.22 seance-01/liste.html && echo "Aucune erreur" |
 | | 2 | | | |
 | | 3 | | | |
 | | 4 | | | |
@@ -43,7 +43,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-Réponse :
+Réponse :  `meta viewport` sert à indiquer au navigateur surtout sur mobile comment mettre en echelle l'affichage de la page,  et `thead` et `tbody` sert à structurer un tableau séparons le head et le body et aussi une meilleur accessibilité.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
