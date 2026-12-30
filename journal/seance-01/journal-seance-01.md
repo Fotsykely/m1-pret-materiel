@@ -32,8 +32,8 @@ Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | trous remplis, 3 équipements ajoutés | validateur W3C KO | même vérificateur lancé en locale: npx --yes vnu-jar@26.12.22 seance-01/liste.html && echo "Aucune erreur" |
-| | 2 | | | |
+| 9h18 | 1 | trous remplis, 3 équipements ajoutés | validateur W3C KO | même vérificateur lancé en locale: npx --yes vnu-jar@26.12.22 seance-01/liste.html && echo "Aucune erreur" |
+| 9h40 | 2 |  même squelette repris, attributs complétés, 4 équipements dans la liste, test du formulaire | aucune | aucune |
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
@@ -47,7 +47,7 @@ Réponse :  `meta viewport` sert à indiquer au navigateur surtout sur mobile co
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-Réponse :
+Réponse : la différence entre `id` et `name` est que l'id est unique pour chaque élément et sert surtout à identifier un élément dans le DOM, tandis que le name peut être utilisé pour plusieurs éléments et est principalement utilisé pour recuperer les données dans les formulairs et servira à PHP.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
